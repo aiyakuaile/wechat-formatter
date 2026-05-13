@@ -67,6 +67,10 @@ AI 排版功能用于优化 Markdown 的「结构」而不是改写文章内容�
 
 ## 快速开始
 
+### 一键部署到 Vercel
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/mspringjade/wechat-formatter)
+
 ### 环境要求
 
 - Node.js 20.9.0 或更高版本（Next.js 16 要求）
